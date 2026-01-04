@@ -3,9 +3,13 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import Footer from "./components/Footer";
 import HomePage from "./pages/HomePage";
-import LoginPage from "./pages/LoginPage";
-import Register from "./pages/Register";
+import UserLogin from "./pages/UserLogin";
+import UserRegister from "./pages/UserRegister";  
 import Navbar from "./components/homepage/Navbar";
+
+import AdminLogin from "./pages/AdminLogin";   
+import AdminRegister from "./pages/AdminRegister";
+
 /* Layout with footer */
 const Layout = ({ children }) => {
   return (
@@ -31,8 +35,11 @@ function App() {
             }
           />
 
-          <Route path="/login" element={<LoginPage />} />
-          <Route path="/register" element={<Register />} />
+          <Route path="/user/login" element={<UserLogin />} />
+          <Route path="/user/register" element={<UserRegister />} />
+          
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin/register" element={<UserRegister />} />
         </Routes>
   
     </Router>

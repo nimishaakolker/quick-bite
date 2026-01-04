@@ -18,10 +18,10 @@ const Footer = () => {
         min-h-[200px] md:min-h-[300px] lg:min-h-[400px]
         "
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-12 flex flex-col justify-between h-full w-full">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-32 lg:px-12 flex flex-col justify-between h-full w-full">
 
         {/* Main Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 mb-8 md:mb-12 text-center lg:text-left">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 mb-8 md:mb-12 justify-center text-center lg:text-left">
           
           {/* Brand Section */}
           <div className="flex flex-col gap-3 items-center lg:items-start">

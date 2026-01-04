@@ -6,7 +6,7 @@ const Hero = () => {
     <section className="relative min-h-screen flex flex-col items-center justify-center bg-[#fefefe] text-center overflow-hidden px-4 sm:px-6 md:px-8 pt-16 md:pt-24 lg:pt-32">
 
       {/* Hero Content */}
-      <div className="hero-content max-w-3xl z-10 flex flex-col items-center space-y-8 md:space-y-12">
+      <div className="hero-content max-w-3xl z-10 flex flex-col items-center space-y-5 md:space-y-4">
         <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#8b7355] leading-snug">
           Hungry...?
         </h2>
@@ -18,15 +18,15 @@ const Hero = () => {
         </p>
 
         {/* Button wrapped in div to allow independent spacing */}
-        <div className="mt-12 sm:mt-16 md:mt-20">
+        <div>
           <a
             href="#restaurants"
-            className="w-full sm:w-96 md:w-[150px] lg:w-[260px] lg:min-h-[30px]
+            className="w-full 
                        bg-gradient-to-r from-[#8b7355] to-[#4a3728] 
                        hover:from-[#6b4e3d] hover:to-[#4a3728] 
                        text-[#f6ede8] font-semibold shadow-lg 
                        hover:shadow-xl transition-all duration-300 ease-in-out 
-                       px-10 py-5 text-xl text-center block"
+                       px-10 py-1 text-xl rounded-sm text-center block"
           >
             Order Now
           </a>
