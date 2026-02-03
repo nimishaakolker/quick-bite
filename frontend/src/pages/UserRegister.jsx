@@ -167,7 +167,7 @@ const UserRegister = () => {
 
           <p className="text-center mt-6 text-sm text-gray-600">
             Already have an account?{' '}
-            <Link to="/login" className="text-[#E7A545] font-medium hover:underline">
+            <Link to="/user/login" className="text-[#E7A545] font-medium hover:underline">
               Log in
             </Link>
           </p>

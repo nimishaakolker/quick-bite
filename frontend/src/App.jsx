@@ -10,7 +10,7 @@ import Navbar from "./components/homepage/Navbar";
 import AdminLogin from "./pages/AdminLogin";   
 import AdminRegister from "./pages/AdminRegister";
 
-/* Layout with footer */
+
 const Layout = ({ children }) => {
   return (
     <>
@@ -24,7 +24,6 @@ const Layout = ({ children }) => {
 function App() {
   return (
     <Router>
-    
         <Routes>
           <Route
             path="/"

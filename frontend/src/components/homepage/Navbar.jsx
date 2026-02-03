@@ -31,7 +31,7 @@ const Navbar = () => {
 
   return (
     <>
-      {/* ================= NAVBAR ================= */}
+    
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
@@ -40,14 +40,14 @@ const Navbar = () => {
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 flex justify-between items-center">
-          {/* Brand */}
+         
           <Link to="/" onClick={closeMenus}>
             <h1 className="font-bold text-[#3a2116] text-3xl md:text-4xl">
               QuickBite
             </h1>
           </Link>
 
-          {/* ================= DESKTOP NAV ================= */}
+     
           <nav className="hidden md:flex items-center gap-12">
             <Link to="/" className={linkClass}>Home</Link>
             <Link to="/cuisines" className={linkClass}>Cuisines</Link>
@@ -83,7 +83,6 @@ const Navbar = () => {
             )}
           </nav>
 
-          {/* ================= MOBILE TOGGLE ================= */}
           <button
             onClick={() => setIsOpen(!isOpen)}
             className="md:hidden text-3xl text-[#3a2116] relative z-[60]"
@@ -93,7 +92,7 @@ const Navbar = () => {
         </div>
       </header>
 
-      {/* ================= MOBILE MENU ================= */}
+
       <div
         className={`fixed inset-0 z-40 md:hidden transition-all duration-500 ${
           isOpen ? 'visible opacity-100' : 'invisible opacity-0'
@@ -106,7 +105,7 @@ const Navbar = () => {
             isOpen ? 'translate-x-0' : 'translate-x-full'
           } px-8 py-10`}
         >
-          {/* ================= MOBILE PROFILE ================= */}
+          
           {isLoggedIn && (
             <div className="flex justify-center mt-16 mb-10 relative">
               <button onClick={() => setIsProfileOpen(!isProfileOpen)}>
@@ -132,7 +131,7 @@ const Navbar = () => {
             </div>
           )}
 
-          {/* ================= MOBILE LINKS ================= */}
+     
           <div className="flex flex-col gap-6 text-center">
             <Link to="/" className={linkClass} onClick={closeMenus}>Home</Link>
             <Link to="/cuisines" className={linkClass} onClick={closeMenus}>Cuisines</Link>
@@ -141,7 +140,7 @@ const Navbar = () => {
             <Link to="/contact" className={linkClass} onClick={closeMenus}>Contact</Link>
 
             {!isLoggedIn && (
-              <Link to="/login" className={linkClass} onClick={closeMenus}>
+              <Link to="/user/login" className={linkClass} onClick={closeMenus}>
                 Login
               </Link>
             )}
