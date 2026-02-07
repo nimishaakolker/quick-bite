@@ -64,11 +64,10 @@ const UserLogin = () => {
         return;
       }
 
-      // Save token & user info via AuthContext
+     
       login({ token: data.token, user: data.user });
 
-      // Redirect to homepage
-      navigate('/');
+        navigate('/');
     } catch (err) {
       console.error(err);
       setErrors({ general: 'Server error. Please try again later.' });

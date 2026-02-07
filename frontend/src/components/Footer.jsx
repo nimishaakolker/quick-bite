@@ -13,9 +13,9 @@ import { HiMail } from 'react-icons/hi';
 
 const Footer = () => {
   return (
-    <footer className="bg-[#3a2116] text-[#f7ead9] mt-20 
+    <footer className="bg-[#3a2116] text-[#f7ead9] mt-10 
         flex flex-col items-center justify-center 
-        min-h-[200px] md:min-h-[300px] lg:min-h-[400px]
+        min-h-[200px] md:min-h-[200px] lg:min-h-[300px]
         "
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-32 lg:px-12 flex flex-col justify-between h-full w-full">
@@ -78,10 +78,10 @@ const Footer = () => {
             </div>
           </div>
         </div>
-               <div className='h-10'></div>
+               <div className='h-2'></div>
         {/* Bottom Copyright */}
-        <div className="text-center  border-t border-[#7b4b2a] opacity-70 text-xs sm:text-sm  pb-4 md:pt-6 md:pb-6 lg:mt-18 lg:pb-8">
-          <div className='h-5'></div>
+        <div className="text-center border-t border-[#7b4b2a] opacity-70 text-xs sm:text-sm pb-4 md:pt-6 md:pb-6 lg:mt-12 lg:pb-8">
+          <div className='h-2'></div>
           <p>&copy; 2025 ReelEats. All rights reserved. Made with ❤️ for food lovers.</p>
         </div>
       </div>
